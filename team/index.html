@@ -1,0 +1,105 @@
+---
+layout: default
+title: Team
+description: meet our amazing team The Individuals Fueling Our Achievements Our success is owed to their invaluable contributions. Miriam Kim Assistant Professor Miriam...
+css:
+- assets/css/pages/post-74.css
+body_class: page-template-default page page-id-74 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-10 elementor-page elementor-page-74
+---
+<main class="site-main post-74 page type-page status-publish hentry" id="content">
+<div class="page-content">
+<div class="elementor elementor-74" data-elementor-id="74" data-elementor-type="wp-page">
+<div class="elementor-element elementor-element-1bfcbd09 e-flex e-con-boxed e-con e-parent" data-e-type="container" data-element_type="container" data-id="1bfcbd09" data-settings='{"background_background":"gradient","shape_divider_bottom":"waves"}'>
+<div class="e-con-inner">
+<div aria-hidden="true" class="elementor-shape elementor-shape-bottom" data-negative="false">
+<svg preserveaspectratio="none" viewbox="0 0 1000 100" xmlns="http://www.w3.org/2000/svg">
+<path class="elementor-shape-fill" d="M421.9,6.5c22.6-2.5,51.5,0.4,75.5,5.3c23.6,4.9,70.9,23.5,100.5,35.7c75.8,32.2,133.7,44.5,192.6,49.7
+	c23.6,2.1,48.7,3.5,103.4-2.5c54.7-6,106.2-25.6,106.2-25.6V0H0v30.3c0,0,72,32.6,158.4,30.5c39.2-0.7,92.8-6.7,134-22.4
+	c21.2-8.1,52.2-18.2,79.7-24.2C399.3,7.9,411.6,7.5,421.9,6.5z"></path>
+</svg> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-2386884 e-flex e-con-boxed e-con e-parent" data-e-type="container" data-element_type="container" data-id="2386884" data-settings='{"background_background":"classic"}'>
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-e101ae5 elementor-widget elementor-widget-heading" data-e-type="widget" data-element_type="widget" data-id="e101ae5" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h3 class="elementor-heading-title elementor-size-default">meet our amazing team</h3> </div>
+</div>
+<div class="elementor-element elementor-element-1755a9a elementor-widget elementor-widget-heading" data-e-type="widget" data-element_type="widget" data-id="1755a9a" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h2 class="elementor-heading-title elementor-size-default">The Individuals Fueling Our Achievements
+</h2> </div>
+</div>
+<div class="elementor-element elementor-element-7f32c71 elementor-widget elementor-widget-text-editor" data-e-type="widget" data-element_type="widget" data-id="7f32c71" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<p>Our success is owed to their invaluable contributions.</p> </div>
+</div>
+<div class="elementor-element elementor-element-7063323 e-con-full e-flex e-con e-child" data-e-type="container" data-element_type="container" data-id="7063323">
+{% for member in site.data.team.members %}{% assign href = member.link %}{% if member.link %}{% unless member.link contains "://" %}{% assign href = site.baseurl | append: member.link %}{% endunless %}{% endif %}
+<div class="elementor-element elementor-element-23258f5 elementor-widget__width-initial elementor-widget-mobile__width-inherit elementor-position-top elementor-widget elementor-widget-image-box" data-e-type="widget" data-element_type="widget" data-widget_type="image-box.default">
+<div class="elementor-widget-container">
+<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img">{% if member.link %}<a href="{{ href }}" tabindex="-1">{% endif %}<img src="{{ site.baseurl }}/assets/images/team/{{ member.photo }}" alt="{{ member.name }}" width="800" height="800" loading="lazy" decoding="async">{% if member.link %}</a>{% endif %}</figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">{% if member.link %}<a href="{{ href }}">{{ member.name }}</a>{% else %}{{ member.name }}{% endif %}</h3><p class="elementor-image-box-description"><b>{{ member.role }}</b><br>{{ member.bio }}{% if member.link %} <a href="{{ href }}">Read full bio &rarr;</a>{% endif %}</p></div></div> </div>
+</div>
+{% endfor %}
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-4c130e14 e-flex e-con-boxed e-con e-parent" data-e-type="container" data-element_type="container" data-id="4c130e14" data-settings='{"background_background":"classic"}'>
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-6ec803cb e-con-full e-flex e-con e-child" data-e-type="container" data-element_type="container" data-id="6ec803cb">
+<div class="elementor-element elementor-element-4048f2ee e-flex e-con-boxed e-con e-child" data-e-type="container" data-element_type="container" data-id="4048f2ee">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-71ea03de elementor-widget elementor-widget-heading" data-e-type="widget" data-element_type="widget" data-id="71ea03de" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h2 class="elementor-heading-title elementor-size-default">Lab Alumni</h2> </div>
+</div>
+<div class="elementor-element elementor-element-3ba3ca04 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-e-type="widget" data-element_type="widget" data-id="3ba3ca04" data-widget_type="icon-list.default">
+<div class="elementor-widget-container">
+<ul class="elementor-icon-list-items">{% for person in site.data.team.alumni %}<li class="elementor-icon-list-item">
+<span class="elementor-icon-list-icon">
+<svg aria-hidden="true" class="e-font-icon-svg e-far-window-minimize" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M480 480H32c-17.7 0-32-14.3-32-32s14.3-32 32-32h448c17.7 0 32 14.3 32 32s-14.3 32-32 32z"></path></svg> </span>
+<span class="elementor-icon-list-text"><b>{{ person.name }}</b><br>{{ person.role }}</span>
+</li>{% endfor %}</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-2ea672ce e-flex e-con-boxed e-con e-parent" data-e-type="container" data-element_type="container" data-id="2ea672ce" data-settings='{"background_background":"gradient","shape_divider_top":"waves"}'>
+<div class="e-con-inner">
+<div aria-hidden="true" class="elementor-shape elementor-shape-top" data-negative="false">
+<svg preserveaspectratio="none" viewbox="0 0 1000 100" xmlns="http://www.w3.org/2000/svg">
+<path class="elementor-shape-fill" d="M421.9,6.5c22.6-2.5,51.5,0.4,75.5,5.3c23.6,4.9,70.9,23.5,100.5,35.7c75.8,32.2,133.7,44.5,192.6,49.7
+	c23.6,2.1,48.7,3.5,103.4-2.5c54.7-6,106.2-25.6,106.2-25.6V0H0v30.3c0,0,72,32.6,158.4,30.5c39.2-0.7,92.8-6.7,134-22.4
+	c21.2-8.1,52.2-18.2,79.7-24.2C399.3,7.9,411.6,7.5,421.9,6.5z"></path>
+</svg> </div>
+<div class="elementor-element elementor-element-68a4e34c e-con-full e-flex e-con e-child" data-e-type="container" data-element_type="container" data-id="68a4e34c">
+<div class="elementor-element elementor-element-5bc4c2b1 elementor-mobile-align-center elementor-widget elementor-widget-button" data-e-type="widget" data-element_type="widget" data-id="5bc4c2b1" data-widget_type="button.default">
+<div class="elementor-widget-container">
+<div class="elementor-button-wrapper">
+<a class="elementor-button elementor-button-link elementor-size-md" href="{{ site.baseurl }}/contact-us/">
+<span class="elementor-button-content-wrapper">
+<span class="elementor-button-icon">
+<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-right" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"></path></svg> </span>
+<span class="elementor-button-text">Contact Us</span>
+</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-34ac884f e-con-full e-flex e-con e-child" data-e-type="container" data-element_type="container" data-id="34ac884f">
+<div class="elementor-element elementor-element-343157c3 elementor-hidden-mobile elementor-widget elementor-widget-image" data-e-type="widget" data-element_type="widget" data-id="343157c3" data-widget_type="image.default">
+<div class="elementor-widget-container">
+<img alt="" class="attachment-full size-full wp-image-759" decoding="async" height="899" loading="lazy" src="{{ site.baseurl }}/assets/images/site/Illustration3_Miriam-Kim_DrawImpacts-e1715035156616.png" width="819"/> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="post-tags">
+</div>
+</div>
+</main>

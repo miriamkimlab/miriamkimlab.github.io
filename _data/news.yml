@@ -1,0 +1,83 @@
+# News page (miriamkimlab.com/news/) — newest month first.
+#
+# - month: the heading, e.g. "March 2027"
+#   items: one or more news lines
+#     - text: what happened (you can include a link like <a href="https://...">this</a>)
+#       link: (optional) makes the whole line a link
+#   photos: (optional) file names of photos in assets/images/news/
+#
+# To add news: copy the example below to the top of the list (just under this comment),
+# remove the "# " at the start of each line, and edit it.
+#
+# - month: December 2026
+#   items:
+#     - text: Something great happened!
+#   photos:
+#     - my-photo.jpg
+
+- month: November 2026
+  items:
+  - text: Jonathan and Alex present posters at the Undergraduate Research Symposium at Danforth
+  photos:
+  - IMG_0559-copy.jpg
+  - PXL_20261106_175852069.jpg
+  - PXL_20261106_175920298.MP_.jpg
+- month: August 2026
+  items:
+  - text: Celebrating Jack's birthday plus anniversary
+  photos:
+  - 20260821-Indian.jpg
+- month: July 2026
+  items:
+  - text: We escaped... with one minute to spare!
+  photos:
+  - IMG_3369.jpg
+- month: June 2026
+  items:
+  - text: Saúl, Amelia and Jack present posters at the HDMP retreat
+  photos:
+  - PXL_20260624_211919293.MP_.jpg
+  - PXL_20260624_210425532.jpg
+- month: February 2026
+  items:
+  - text: Taking a lunch break at Saigon Cafe!
+  photos:
+  - PXL_20260227_202629912-copy.jpg
+- month: January 2026
+  items:
+  - text: Alex Rice joins the lab as an undergraduate researcher. Welcome Alex!
+  - text: Caruna Jacobs joins the lab as a research technician. Welcome Caruna!
+- month: December 2025
+  items:
+  - text: Bowling to celebrate the end of the year!
+  photos:
+  - IMG_8327-1.jpg
+- month: November 2025
+  items:
+  - text: Amelia Kung joins the lab as a research technician. Welcome Amelia!
+- month: September 2025
+  items:
+  - text: Kailey Pendergrass joins the lab as an undergraduate researcher. Welcome Kailey!
+- month: August 2025
+  items:
+  - text: Jack Kukulis joins the lab as a research technician. Welcome Jack!
+- month: July 2025
+  items:
+  - text: We receive a Leukemia Research Foundation New Investigator Grant
+    link: https://leukemiarf.org/research/recipients/miriam-kim/
+  - text: Jonathan presents a poster at the DBBS Summer Research Programs Closing Symposium
+  photos:
+  - KakaoTalk_Photo_2025-07-24-21-07-30-002.jpeg
+- month: June 2025
+  items:
+  - text: Rebecca Detweiler and Jonathan Leung join as summer undergraduate researchers - welcome to you both, looking forward to a fantastic summer!
+- month: May 2025
+  items:
+  - text: Check out our new publication in Molecular Therapy! "Targeting CD117 on hematopoietic stem and progenitor cells impairs CAR T cell activity" <a href="https://doi.org/10.1016/j.ymthe.2025.05.033">https://doi.org/10.1016/j.ymthe.2025.05.033</a>
+- month: April 2025
+  items:
+  - text: We receive a Gabrielle’s Angel Foundation Foundation Award
+    link: https://gabriellesangels.org/what-we-do/our-grantees/
+- month: March 2025
+  items:
+  - text: Saúl Alcántara joins the lab as a research technician. Welcome Saúl!

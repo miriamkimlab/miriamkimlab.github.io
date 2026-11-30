@@ -1,0 +1,60 @@
+# Team page (miriamkimlab.com/team/)
+#
+# MEMBERS — shown as cards, in this order.
+#   name:  full name
+#   role:  shown in bold above the bio
+#   photo: file name of a photo in the folder assets/images/team/
+#          (upload the photo there first; any shape works, it is cropped to fit)
+#   bio:   a few sentences
+#   link:  (optional) a page to link to, e.g. /miriam-kim/ — adds "Read full bio →"
+#
+# To add someone: copy an existing entry (from "- name:" down to the end of the bio),
+# paste it where you want the card to appear, and change the details.
+# To remove someone: delete their entry (and add them to alumni below if you like).
+
+members:
+  - name: Miriam Kim
+    role: Assistant Professor
+    photo: 12A8785_edited.jpg
+    bio: Miriam is an Assistant Professor in the Division of Oncology at Washington University in St. Louis. She grew up in Seoul, South Korea and received her MD from Seoul National University [...]
+    link: /miriam-kim/
+  - name: Saúl D. Alcántara
+    role: Research Technician
+    photo: Saul.jpeg
+    bio: Saúl graduated from Brown University with a Bachelor of Science in Immunobiology. He hopes to one day conduct research developing accessible parasite immunotherapy for neglected tropical diseases. Outside of the lab, Saúl enjoys cooking, weightlifting, hiking, and playing Pokémon Go.
+  - name: Jack Kukulis
+    role: Research Technician
+    photo: Jack_photo-1.jpg
+    bio: Jack graduated from Michigan State University with a B.S. in Biochemistry and Molecular Biology and a minor in Pharmacology and Toxicology. He hopes to attend graduate school in the near future and pursue a career in Cancer Immunology, focusing specifically on the field of CAR T cell therapy. Outside the lab, he loves to explore new cuisines, bake, read mystery novels, and play with his cat.
+  - name: Amelia Kung
+    role: Research Technician
+    photo: Amelia_photo-1.jpg
+    bio: Amelia is a graduate of Washington University in St. Louis, where she earned her B.A. in Microbiology with a minor in Anthropology. She plans to pursue a career in medicine and developed a strong interest in oncology through her work as a Patient Care Technician at BJC’s Siteman Cancer Center. Outside the lab, Amelia enjoys dancing and equestrian showjumping.
+  - name: Caruna Jacob
+    role: Research Technician
+    photo: Caruna_photo_website.jpg
+    bio: Caruna graduated from the University of California, Los Angeles with a B.S. in Biology. She hopes to attend graduate school one day and pursue a career in research. Outside of the lab, she likes to read, bake, travel, and skydive.
+  - name: Jonathan Leung
+    role: Undergraduate Researcher
+    photo: Jonathan-Leung-1-1.jpg
+    bio: Jonathan is an undergraduate researcher pursuing a degree in Biochemistry at Washington University in St. Louis. In the future, he hopes to work in the field of immunology. Outside of the lab, he likes to explore new cuisines, practice taekwondo, and sleep in when he can.
+  - name: Alex Rice
+    role: Undergraduate Researcher
+    photo: Alex_photo-copy.jpeg
+    bio: Alex Rice is an undergraduate student pursuing a degree in Biochemistry at Washington University in St. Louis. In the future, he hopes to work in either immunology or oncology. Outside of the lab, he loves going to the gym, doing Brazilian jiu-jitsu, reading, and playing the trumpet.
+  - name: Paul Sanchez
+    role: Undergraduate Researcher
+    photo: Paul_Sanchez.jpeg
+    bio: Paul is an undergraduate at Saint Louis University majoring in Biomedical Engineering. In the future, he plans to pursue a career in medicine while also conducting research. He has a strong interest in the intersection of oncology and orthopedics, especially cancer metastasis in bone. Outside the lab Paul loves building Gundam plastic model kits, cooking, exploring new places, and traveling to different countries.
+
+# ALUMNI — listed under "Lab Alumni" at the bottom of the page.
+#   name: full name
+#   role: role and where they went / came from
+
+alumni:
+  - name: Rebecca Detweiler
+    role: Undergraduate Researcher, University of South Florida
+  - name: Rubina Thomas
+    role: Research Technician
+  - name: Kailey Pendergrass
+    role: Undergraduate Researcher, Washington University in St. Louis

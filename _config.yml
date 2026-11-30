@@ -1,0 +1,35 @@
+# Site settings. After editing this file, GitHub rebuilds the site automatically.
+
+title: Miriam Kim Lab
+description: We aim to rationally manipulate the immune system to treat cancer.
+footer_text: All rights reserved
+# Address of the live site (used for search engines and link previews)
+url: https://miriamkimlab.com
+# Leave baseurl empty. Only set it (e.g. "/my-repo") if the site is viewed at username.github.io/my-repo/
+baseurl: ""
+# Default picture shown when a page is shared on social media
+image: assets/images/site/Miriam-Kim_Lab_Illustration_DrawImpacts-1.png
+
+# Stylesheets loaded on every page (carried over from the WordPress site)
+common_css:
+- assets/css/wordpress-base.css
+- assets/css/theme/style.min.css
+- assets/css/theme/theme.min.css
+- assets/css/theme/header-footer.min.css
+- assets/css/elementor/frontend.min.css
+- assets/css/pages/post-10.css
+- assets/css/elementor/widget-heading.min.css
+- assets/css/elementor/widget-image.min.css
+- assets/css/elementor/shapes.min.css
+- assets/css/fonts/manrope.css
+- assets/css/fonts/montserrat.css
+- assets/css/elementor/widget-icon-box.min.css
+- assets/css/elementor/e-animation-grow.min.css
+- assets/css/elementor/widget-icon-list.min.css
+- assets/css/elementor/widget-image-box.min.css
+- assets/css/elementor/widget-testimonial.min.css
+- assets/css/elementor/widget-google_maps.min.css
+
+exclude:
+  - README.md
+  - LICENSE

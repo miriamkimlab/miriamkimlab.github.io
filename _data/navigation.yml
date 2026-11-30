@@ -1,0 +1,23 @@
+# The menu at the top of every page.
+# - title: the text shown in the menu
+#   url:   the page address (starts and ends with "/"), or a full web address
+#   children: (optional) items shown in the dropdown under this item
+
+- title: Research
+  url: /research/
+- title: Publications
+  url: /publications/
+- title: Team
+  url: /team/
+  children:
+  - title: Principal Investigator
+    url: /miriam-kim/
+- title: Philosophy
+  url: /philosophy/
+- title: News
+  url: /news/
+- title: Contact Us
+  url: /contact-us/
+  children:
+  - title: Opportunities
+    url: /opportunities/

@@ -1,0 +1,129 @@
+---
+layout: default
+title: Publications
+description: Browse through our latest manuscripts Key Publications Targeting CD117 on hematopoietic stem and progenitor cells impairs CAR T cell activity Rubina Thomas,...
+css:
+- assets/css/pages/post-90.css
+body_class: page-template-default page page-id-90 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-10 elementor-page elementor-page-90
+---
+<main class="site-main post-90 page type-page status-publish hentry" id="content">
+<div class="page-content">
+<div class="elementor elementor-90" data-elementor-id="90" data-elementor-type="wp-page">
+<div class="elementor-element elementor-element-19e59d2a e-flex e-con-boxed e-con e-parent" data-e-type="container" data-element_type="container" data-id="19e59d2a" data-settings='{"background_background":"gradient","shape_divider_bottom":"waves"}'>
+<div class="e-con-inner">
+<div aria-hidden="true" class="elementor-shape elementor-shape-bottom" data-negative="false">
+<svg preserveaspectratio="none" viewbox="0 0 1000 100" xmlns="http://www.w3.org/2000/svg">
+<path class="elementor-shape-fill" d="M421.9,6.5c22.6-2.5,51.5,0.4,75.5,5.3c23.6,4.9,70.9,23.5,100.5,35.7c75.8,32.2,133.7,44.5,192.6,49.7
+	c23.6,2.1,48.7,3.5,103.4-2.5c54.7-6,106.2-25.6,106.2-25.6V0H0v30.3c0,0,72,32.6,158.4,30.5c39.2-0.7,92.8-6.7,134-22.4
+	c21.2-8.1,52.2-18.2,79.7-24.2C399.3,7.9,411.6,7.5,421.9,6.5z"></path>
+</svg> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-6a1d96fc e-flex e-con-boxed e-con e-parent" data-e-type="container" data-element_type="container" data-id="6a1d96fc" data-settings='{"background_background":"classic"}'>
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-7d1f9f13 e-flex e-con-boxed e-con e-child" data-e-type="container" data-element_type="container" data-id="7d1f9f13">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-609b262c elementor-widget elementor-widget-heading" data-e-type="widget" data-element_type="widget" data-id="609b262c" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h3 class="elementor-heading-title elementor-size-default">Browse through our latest manuscripts</h3> </div>
+</div>
+<div class="elementor-element elementor-element-7dc37c3a elementor-widget elementor-widget-heading" data-e-type="widget" data-element_type="widget" data-id="7dc37c3a" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h2 class="elementor-heading-title elementor-size-default">Key Publications</h2> </div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-328fff4c e-con-full e-flex e-con e-child" data-e-type="container" data-element_type="container" data-id="328fff4c">{% for pub in site.data.publications.featured %}
+<div class="elementor-element elementor-element-1dd07366 e-con-full e-flex e-con e-child" data-e-type="container" data-element_type="container" data-settings='{"background_background":"classic"}'>
+<div class="elementor-element elementor-element-6a0dd36 elementor-widget elementor-widget-image" data-e-type="widget" data-element_type="widget" data-widget_type="image.default">
+<div class="elementor-widget-container">
+<img src="{{ site.baseurl }}/assets/images/publications/{{ pub.image }}" alt="" width="800" height="1024" loading="lazy" decoding="async"> </div>
+</div>
+<div class="elementor-element elementor-element-3425c35c elementor-widget elementor-widget-icon-box" data-e-type="widget" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-widget-container">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h3 class="elementor-icon-box-title">
+<span>{{ pub.title }}</span>
+</h3>
+<p class="elementor-icon-box-description">{{ pub.citation }}</p>
+</div>
+</div>
+</div>
+</div>
+{% if pub.pdf or pub.link %}<div class="elementor-element elementor-element-63632818 elementor-align-left elementor-mobile-align-center elementor-widget elementor-widget-button" data-e-type="widget" data-element_type="widget" data-widget_type="button.default">
+<div class="elementor-widget-container">
+<div class="elementor-button-wrapper">
+<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow" href="{% if pub.pdf %}{{ site.baseurl }}/assets/papers/{{ pub.pdf }}{% else %}{{ pub.link }}{% endif %}" target="_blank">
+<span class="elementor-button-content-wrapper">
+<span class="elementor-button-icon">
+<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-right" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"></path></svg> </span>
+<span class="elementor-button-text">{% if pub.button %}{{ pub.button }}{% elsif pub.pdf %}Download pdf{% else %}Read paper{% endif %}</span>
+</span>
+</a>
+</div>
+</div>
+</div>{% endif %}
+</div>
+{% endfor %}</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-6dee8bea e-flex e-con-boxed e-con e-parent" data-e-type="container" data-element_type="container" data-id="6dee8bea" data-settings='{"background_background":"classic"}'>
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-7dbe4d71 e-con-full e-flex e-con e-child" data-e-type="container" data-element_type="container" data-id="7dbe4d71">
+<div class="elementor-element elementor-element-2badddae e-flex e-con-boxed e-con e-child" data-e-type="container" data-element_type="container" data-id="2badddae">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-26559e03 elementor-widget elementor-widget-heading" data-e-type="widget" data-element_type="widget" data-id="26559e03" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h2 class="elementor-heading-title elementor-size-default">Complete List of Publications</h2> </div>
+</div>
+<div class="elementor-element elementor-element-c52e2fe elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-e-type="widget" data-element_type="widget" data-id="c52e2fe" data-widget_type="icon-list.default">
+<div class="elementor-widget-container">
+<ul class="elementor-icon-list-items">{% for paper in site.data.publications.all %}<li class="elementor-icon-list-item">
+<span class="elementor-icon-list-icon">
+<svg aria-hidden="true" class="e-font-icon-svg e-fas-circle" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"></path></svg> </span>
+<span class="elementor-icon-list-text"><b>{{ paper.title }}</b>{% if paper.authors %}<br>{{ paper.authors }}{% endif %}{% if paper.journal %}<br>{{ paper.journal }}{% endif %}</span>
+</li>{% endfor %}</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-58c97c9d e-flex e-con-boxed e-con e-parent" data-e-type="container" data-element_type="container" data-id="58c97c9d" data-settings='{"background_background":"gradient","shape_divider_top":"waves"}'>
+<div class="e-con-inner">
+<div aria-hidden="true" class="elementor-shape elementor-shape-top" data-negative="false">
+<svg preserveaspectratio="none" viewbox="0 0 1000 100" xmlns="http://www.w3.org/2000/svg">
+<path class="elementor-shape-fill" d="M421.9,6.5c22.6-2.5,51.5,0.4,75.5,5.3c23.6,4.9,70.9,23.5,100.5,35.7c75.8,32.2,133.7,44.5,192.6,49.7
+	c23.6,2.1,48.7,3.5,103.4-2.5c54.7-6,106.2-25.6,106.2-25.6V0H0v30.3c0,0,72,32.6,158.4,30.5c39.2-0.7,92.8-6.7,134-22.4
+	c21.2-8.1,52.2-18.2,79.7-24.2C399.3,7.9,411.6,7.5,421.9,6.5z"></path>
+</svg> </div>
+<div class="elementor-element elementor-element-45e8246e e-con-full e-flex e-con e-child" data-e-type="container" data-element_type="container" data-id="45e8246e">
+<div class="elementor-element elementor-element-1b471cc6 elementor-mobile-align-center elementor-widget elementor-widget-button" data-e-type="widget" data-element_type="widget" data-id="1b471cc6" data-widget_type="button.default">
+<div class="elementor-widget-container">
+<div class="elementor-button-wrapper">
+<a class="elementor-button elementor-button-link elementor-size-md" href="{{ site.baseurl }}/contact-us/">
+<span class="elementor-button-content-wrapper">
+<span class="elementor-button-icon">
+<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-right" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"></path></svg> </span>
+<span class="elementor-button-text">Contact Us</span>
+</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-1d898e89 e-con-full e-flex e-con e-child" data-e-type="container" data-element_type="container" data-id="1d898e89">
+<div class="elementor-element elementor-element-72b44891 elementor-hidden-mobile elementor-widget elementor-widget-image" data-e-type="widget" data-element_type="widget" data-id="72b44891" data-widget_type="image.default">
+<div class="elementor-widget-container">
+<img alt="" class="attachment-full size-full wp-image-759" decoding="async" height="899" loading="lazy" src="{{ site.baseurl }}/assets/images/site/Illustration3_Miriam-Kim_DrawImpacts-e1715035156616.png" width="819"/> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="post-tags">
+</div>
+</div>
+</main>
